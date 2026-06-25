@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="todo-card">
+      <header class="todo-header">
+        <div>
+          <h1>Todo List</h1>
+          <p>Keep track of your tasks and finish more work.</p>
+        </div>
+      </header>
+      <form id="todo-form" class="todo-form" autocomplete="off">
+        <label for="todo-input" class="visually-hidden">New task</label>
+        <input id="todo-input" type="text" placeholder="Add a new task" />
+        <button type="submit">Add</button>
+      </form>
+      <div class="toolbar">
+        <div class="status-text" id="status-text">0 tasks</div>
+        <div class="thank-you" id="thank-you" aria-live="polite"></div>
+        <button id="clear-completed" class="secondary" type="button">Clear completed</button>
+      </div>
+      <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
